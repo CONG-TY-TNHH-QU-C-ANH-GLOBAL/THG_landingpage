@@ -48,6 +48,7 @@ const DomesticPricingPage = lazy(() => import("./pages/DomesticPricingPage"));
 const ChinhNgachPricingPage = lazy(() => import("./pages/ChinhNgachPricingPage"));
 const CatalogPage = lazy(() => import("./pages/CatalogPage"));
 const ShippingPolicyPage = lazy(() => import("./pages/ShippingPolicyPage"));
+const PrivacyPage = lazy(() => import("./pages/PrivacyPage"));
 const BlogDetailPage = lazy(loadBlogDetail);
 const CareersPage = lazy(() => import("./pages/CareersPage"));
 const JobDetailPage = lazy(() => import("./pages/JobDetailPage"));
@@ -161,6 +162,7 @@ const AppRoutes = () => {
               <Route index element={<Index />} />
               <Route path="policy" element={<PolicyPage />} />
               <Route path="shipping-policy" element={<ShippingPolicyPage />} />
+              <Route path="privacy" element={<PrivacyPage />} />
               <Route path="blog" element={<BlogPage />} />
               <Route path="blog/:slug" element={<BlogDetailPage />} />
               <Route path="blog-preview/:token" element={<BlogDetailPage />} />
